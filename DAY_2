@@ -52,3 +52,19 @@ class Main{
         System.out.print(a);
     }
 }
+
+
+6. CHECK WHEATHER THE GIVEN NUMBER IS EQUAL TO 0
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if (a==0)
+        System.out.print("Equal");
+        else
+        System.out.print("Not Equal");
+    }
+}
+  
