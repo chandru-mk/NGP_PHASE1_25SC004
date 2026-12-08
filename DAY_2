@@ -118,3 +118,55 @@ public class Main
 		System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+(a%3));
 	}
 }
+
+10. TO CHECK THE NUMBER IS DIVISIBLE BY 3 AND 5
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if (a%3==0)
+		System.out.print("HI");
+		if(a%5==0)
+		System.out.print("HELLO");
+		
+	}
+}
+
+11. TO FIND THE GIVEN YEAR IS LEAP YEAR OR NOT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if (a%400==0 || (a%4==0&&a%100!=0))
+			System.out.print("LEAP YEAR");
+		else
+			System.out.print("NOT LEAP YEAR");
+
+	}
+}
+
+12. EB BILL CALCULATION
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if(a>=1 && a<=100)
+		    System.out.print(a*10);
+		else if (a>100 && a<=200)
+		System.out.print((100*10)+(a-100)*15);
+		else if (a>200 && a<=300)
+		System.out.print((100*10)+(100*15)+(a-100)*20);
+		else 
+		System.out.print((100*10)+(100*15)+(100*20)+(a-300)*25);
+
+	}
+}
