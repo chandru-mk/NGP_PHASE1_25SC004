@@ -101,3 +101,20 @@ public class Main
 		System.out.print(a+" is greater");
 	}
 }
+
+9. TO CHECK THE NUMBER IS DIVISIBLE BY 3 AND PRINT REMAINDER IF NOT 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		
+		if (a%3==0)
+		System.out.print("DIVISIBLE BY 3");
+		
+		else
+		System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+(a%3));
+	}
+}
