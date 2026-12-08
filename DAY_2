@@ -41,3 +41,14 @@ class Main{
         System.out.printf("%.2f",a);
     }
 }
+
+5. GET CHARACTER INPUT FROM USER AND PRINT IT 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        char a=sc.next().charAt(0);
+        System.out.print(a);
+    }
+}
