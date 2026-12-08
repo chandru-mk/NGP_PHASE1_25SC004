@@ -68,3 +68,19 @@ class Main{
     }
 }
   
+7. TO FIND ZERO POSITIVE OR NEGATIVE 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if (a<0)
+		System.out.print("NEGATIVE");
+		else if(a==0)
+		System.out.print("ZERO");
+		else
+		System.out.print("POSITIVE");
+	}
+}
