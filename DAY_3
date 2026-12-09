@@ -1,0 +1,77 @@
+1. TO CHECK THE GIVEN TIME IS VALID OR NOT 
+
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int h = sc.nextInt();
+        int m = sc.nextInt();
+        int n = sc.nextInt();
+        if ((h>0&& h<=23)&&(m>0&&m<=59)&&(n>0&&n<=59))
+        System.out.print("VALID");
+        else 
+        System.out.print("INVALID");
+    }
+}
+
+
+2. SWITCH CASE 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int i=sc.nextInt();
+        switch(i){
+            case 1:
+                System.out.print("CSE");
+                break;
+            case 2:
+                System.out.print("EEE");
+                break;
+            case 3:
+                System.out.print("CSBS");
+                break;
+            case 4:
+                System.out.print("CS");
+                break;    
+            case 5:
+                System.out.print("AIML");
+                break;    
+            default:
+                System.out.print("INVALID CHOICE"); 
+        }
+          
+    }
+}
+3. 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int i=sc.nextInt();
+        int j=sc.nextInt();
+        char c=sc.next().charAt(0);
+        switch(c){
+            case '+' :
+                System.out.print(i+j);
+                break;
+            case '-':
+                System.out.print(i-j);
+                break;
+            case '*':
+                System.out.print(i*j);
+                break;
+            case '/' :
+                System.out.print(i/j);
+                break;    
+            case '%':
+                System.out.print(i%j);
+                break;    
+            default:
+                System.out.print("INVALID CHOICE"); 
+        }
+          
+    }
+}
