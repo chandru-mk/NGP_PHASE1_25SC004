@@ -75,3 +75,151 @@ class Main{
           
     }
 }
+
+
+4.GETTING INITAL AND FINAL VALUE AND PRINT IT 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int i = sc.nextInt();
+        int j = sc.nextInt();
+        
+        for (int a=i;i<=j;i++){
+            System.out.print(i+ "  ");
+        }
+    }
+}
+
+5. PRINTING THE FACTORS 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int i = sc.nextInt();
+        
+        
+        for (int j=1;j<=i;j++){
+            if (i%j==0)
+            System.out.print(j+ "  ");
+        }
+    }
+}
+6. FIND FACTORIAL 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int i = sc.nextInt();
+        
+        int fact=1;
+        for (int j =1;j<=i;j++){
+            fact=fact*j;
+            
+        }
+        System.out.print(fact+ "  ");
+    }
+}
+
+
+7. MULTIPLICATION TABLE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int i = sc.nextInt();
+        int j= sc.nextInt();
+        
+        for (int y=1;y<=i;y++){
+            System.out.println(y+" * " +j+ " =" +(y*j));
+            
+        }
+        
+    }
+}
+                (OR)
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int i = sc.nextInt();
+		int j= sc.nextInt();
+		int c=0;
+		for (int y=1; y<=i; y++) {
+			c+=j;
+			System.out.println(y+" * " +j+ " =" +c);
+
+		}
+
+	}
+}
+
+8.COUNT NUMBERS
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int i = sc.nextInt();
+		int c=0;
+		while(i!=0){
+		    i=i/10;
+		    c ++;
+		}
+		System.out.println(c);
+	}
+}
+9.SUM OF DIGITS 
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int i = sc.nextInt();
+	    int c=0;
+		while(i!=0) {
+			int a=i%10;
+			c+=a;
+			i=i/10;
+		
+		}
+		System.out.println(c);
+	}
+}
+10. REVERSE OF A NUMBER 
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int i = sc.nextInt();
+	    int a=0;
+	    int rev =0;
+	    while(i!=0){
+	        a=i%10;
+	        rev=(rev*10)+a;
+	        i=i/10;
+	        
+	    
+		}
+		System.out.println(rev);
+	}
+}
+11. FIND THE NUMBER OF OCCOURANCES 
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int i = sc.nextInt();
+		int a=sc.nextInt();
+		int rev =0;
+		int count=0;
+		while(i!=0) {
+			rev=i%10;
+			if(rev==a){
+		    count++;    
+			}
+			i=i/10;
+		}
+		System.out.println(count);
+	}
+}
