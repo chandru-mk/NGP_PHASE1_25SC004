@@ -51,6 +51,8 @@ class Main
 		Scanner sc=new Scanner(System.in);
 		int n=sc.nextInt();
 		int m = sc.nextInt();
+		while(n<=1)
+		n=n+1;
 		for(int j=n; j<=m; j++) {
 			int count=0;
 			for(int i=2; i<=j/2; i++) {
@@ -64,6 +66,193 @@ class Main
 		}
 	}
 }
+ 
+4. ARMSTRONG NUMBER 
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int dig=0;
+		int a=0;
+		int m=n;
+		int y=n;
+	    int sum=0;
+		while(n!=0){
+		    a=n%10;
+		    dig++;
+		    n=n/10;
+		}
+		while(m!=0){
+		    int b=m%10;
+		    sum+=(int)Math.pow(b,dig);
+		    
+		    m=m/10;
+		}
+		if(sum==y)
+		System.out.print("ARMSTRONG NUMBER");
+		else 
+		System.out.print("NOT ARMSTRONG NUMBER");
+
+	}
+}
+
+5. PATTERN PROGRAM 
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int row,col;
+		for(row=0;row<n;row++,System.out.println())
+		{
+		    for(col=0;col<n-row-1;col++){
+		        System.out.print(" ");
+		    }
+		    for(col=0;col<n;col++){
+		        System.out.print("*");
+		    }
+		}
+	}
+}
+OUTPUT:
+5
+    *****
+   *****
+  *****
+ *****
+*****
 
 
+6. PATTERN PROGRAM 2:
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int row,col;
+		for(row=0;row<n;row++,System.out.println())
+		{
+		    for(col=0;col<=row-1;col++){
+		        System.out.print(" ");
+		    }
+		    for(col=0;col<=n;col++){
+		        System.out.print("*");
+		    }
+		}
+	}
+}
 
+OUTPUT:
+5
+******
+ ******
+  ******
+   ******
+    ******
+7. PATTERN 3:
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int row,col;
+		for(row=0;row<n;row++,System.out.println())
+		{
+		    for(col=0;col<n-row;col++){
+		        System.out.print("*");
+		    }
+		    for(col=0;col<=row-1;col++)
+		    System.out.print(" ");
+		    for(col=0;col<n-row;col++){
+		        System.out.print("*");
+		    }
+		}
+	}
+}
+OUTPUT:
+**********
+**** ****
+***  ***
+**   **
+*    *
+
+8. PATTERN 4:
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int row,col;
+		for(row=0;row<n;row++,System.out.println())
+		{
+		    for(col=0;col<=row;col++){
+		        System.out.print("*");
+		    }
+		    for(col=0;col<n-row-1;col++)
+		    System.out.print(" ");
+		    for(col=0;col<=row;col++){
+		        System.out.print("*");
+		    }
+		}
+	}
+}
+
+OUTPUT:
+5
+*    *
+**   **
+***  ***
+**** ****
+**********
+
+9. PATTERN 5:
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int row,col;
+		for(row=0;row<n-1;row++,System.out.println())
+		{
+		    for(col=0;col<=row;col++){
+		        System.out.print("*");
+		    }
+		}
+	    for(row=0;row<n;row++,System.out.println())
+		{
+		    for(col=0;col<n-row;col++){
+		        System.out.print("*");
+		    }
+		} 
+		
+	}
+}
+
+OUTPUT:
+10
+*
+**
+***
+****
+*****
+******
+*******
+********
+*********
+**********
+*********
+********
+*******
+******
+*****
+****
+***
+**
+*
