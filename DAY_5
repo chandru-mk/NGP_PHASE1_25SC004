@@ -287,3 +287,63 @@ class Main{
         }
     }
 }
+
+
+9. SWAPPING ADJACENT ELEMENTS:
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+        for (int i =0;i<n ;i++ ) arr[i] = sc.nextInt(); 
+        int s =0;
+        int e =1;
+        while (true){
+            if (e>=n) break;
+            int temp = arr[s];
+            arr[s] = arr[e];
+            arr[e] = temp;
+            s = s+2;
+            e = e+2;
+        }
+        for (int j =0;j<n ;j++ ) System.out.print(arr[j] + " ");
+    }
+}
+
+output:
+4
+2 3 4 5
+3 2 5 4 
+
+10. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+        for (int i =0;i<n ;i++ ) 
+        arr[i] = sc.nextInt(); 
+        
+        int z = 0;
+        
+        for(int i =0; i<n; i++){
+            if (arr[i] == 0)
+            z++;
+        }
+        for (int i=0; i<z; i++) 
+        arr[i] = 0;
+        for (int i=z; i<n; i++)
+        arr[i] = 1;
+        for (int i=0; i<n; i++) 
+        System.out.print(arr[i] + " ");
+    }
+}
+
+OUTPUT:
+5
+1 0 1 1 0
+0 0 1 1 1 
