@@ -101,7 +101,7 @@ Scalar Variable
 A scalar variable can store only one value. 
 int n; 
 float f; 
-double x; 
+double x;  
 char ch; 
 Variable Stores 
 n 
@@ -127,7 +127,7 @@ datatype arrayname[]=new datatype[];
 
 
 WHY INDEX VALUE STARTS FROM 0?
-WE AHVE TO PLACE THE 1ST ELEMENT IN THE BASE ADDRESS.IF WE START FROM 1 WE CAN'T ALLOCATE THE PLACE FOR FINAL ELEMENT.
+WE HAVE TO PLACE THE 1ST ELEMENT IN THE BASE ADDRESS.IF WE START FROM 1 WE CAN'T ALLOCATE THE PLACE FOR FINAL ELEMENT.
 BASE ADDRESS + (INDEX VALUE * SIZE OF DATA TYPE)
 EG: 1000+(0*4)=1000
     1000+(1*4)=1004
