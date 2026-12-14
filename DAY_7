@@ -1,0 +1,146 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    System.out.print(h+" ");
+	}
+}
+
+1. strlen(stringname)  - to chech the string length 
+2.strcpy(destination,source) - copy one string into another string 
+3.strncpy(destination,source) - copies only the first character 
+4.strcat(destination,source) - string concatenation
+5.strncat(destination,source,N) - appends onlu the first n character of the source string 
+6.strcmp(str1,str2)- compare two strings. it will return 0 if equal.
+7.strncmp(str1,str2,N) - compare N character 
+8.str
+2.TO PRINT THE NUMBER OF CHARACTER 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    int c=0;
+	    for(char ch:h.toCharArray())
+	    c++;
+	    System.out.print(c);
+	}
+}
+3. TO PRINT THE NUMBER OF SPACES :
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine().trim();
+	    int c=1;
+	    for(char ch:h.toCharArray()){
+	        if (ch==' ')
+	        c++;
+	    }
+	   
+	    System.out.print("Number of words occurs:"+c);
+	}
+}
+
+4. COUNT NUMBER OF VOWELS IN A STRING:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    String a=h.toUpperCase();
+	    int c=0;
+	    for(char ch:a.toCharArray()){
+	        if (ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+	        c++;
+	    }
+	   
+	    System.out.print("Number of words occurs:"+c);
+	}
+}
+
+5.to convert lower into upper case:
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    
+	    int c=0;
+	    for(char ch:h.toCharArray()){
+	        
+	        if(ch>='a'&&ch<='z'){
+	        
+	        System.out.print((char)(ch-32));
+	        }
+	        else if(ch>='A'&&ch<='Z'){
+	            
+	            System.out.print((char)(ch+32));
+	        }
+	        else{
+	            System.out.print(ch);
+	        }
+	    } 
+	}
+}
+6.REVERSE THE STRING:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    String rev="";
+	    int c=0;
+	    for(char ch:h.toCharArray()){
+	        rev=ch+rev; 
+	    }
+	    System.out.print(rev+" ");    
+	}
+}
+7.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    
+	    int arr[]=new int[256];
+	    for(char ch:h.toCharArray()){
+	        arr[ch]++;
+	    }
+	    for(int i=0;i<256;i++){
+	        if(arr[i]==1)
+	        System.out.print((char)(i));
+	    }
+	}
+}
+
+8.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    
+	    int arr[]=new int[256];
+	    for(char ch:h.toCharArray()){
+	        arr[ch]++;
+	        
+	        
+	    }
+	    for(int i=0;i<256;i++){
+	        if(arr[i]>0)
+	        System.out.print( (char)(i)+" "+arr[i]);
+	    }
+	}
+}
