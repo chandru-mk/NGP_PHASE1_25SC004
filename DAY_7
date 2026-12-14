@@ -144,3 +144,25 @@ public class Main
 	    }
 	}
 }
+9.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String h = sc.nextLine();
+	    String rev="";
+	    int arr[]=new int[256];
+	    for(char ch:h.toCharArray()){
+	        rev=ch+rev;
+	        
+	        
+	    }
+	    if(h.equals(rev)){
+	        System.out.print("PALINDROME");
+	    }
+	    else{
+	        System.out.print("NOT PALINDROME");
+	    }
+	}
+}
