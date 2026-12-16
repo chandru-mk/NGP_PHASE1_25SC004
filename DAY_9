@@ -126,3 +126,30 @@ class Main {
         o.ps();
     }
 }
+
+7.
+import java.util.*;
+
+class Main {
+    void ps(int n){
+        
+        
+        int x=0;
+        for(int i=1;i<n/2;i++){
+            if(i*i*i==n){
+                x=1;
+                System.out.print("PERFECT SQUARE");
+                break;
+            }
+        }if(x==0){
+            System.out.print("NOT A PERFECT SQUARE");
+        }
+    }
+        
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main o=new Main();
+        o.ps(n);
+    }
+}
