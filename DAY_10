@@ -19,3 +19,155 @@ class Main{
         
     }
 }
+2.MULTILEVEL INHERITANCE
+class Grand {
+    void gen1() {
+        System.out.println("SILVER");
+    }
+}
+
+class Father extends Grand {
+    void gen2() {
+        
+       
+        System.out.println("GOLD " );
+    }
+}
+
+class Son extends Father {
+    void gen3() {
+        System.out.println("DIAMOND");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("---Multilevel inheritance----");
+        System.out.println("Son Properties:");
+        Son s = new Son();
+        s.gen1(); // Inherited from Grand
+        s.gen2(); // Inherited from Father
+        s.gen3(); // Own method of Son
+    }
+}
+3. HIERARCHICAL INHERITANCE:
+class Grand {
+    void gen1() {
+        System.out.println("SILVER");
+    }
+}
+
+class Father extends Grand {
+    void gen2() {
+        System.out.println("GOLD");
+    }
+}
+
+class Son extends Grand {
+    void gen3() {
+        System.out.println("DIAMOND");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("---Hierarchical inheritance----");
+
+        System.out.println("Father Properties:");
+        Father f = new Father();
+        f.gen1(); // Inherited from Grand
+        f.gen2(); // Own method of Father
+
+        System.out.println("\nSon Properties:");
+        Son s = new Son();
+        s.gen1(); // Inherited from Grand
+        s.gen3(); // Own method of Son
+    }
+}
+4.Hybrid Inheritance:
+class Grand {
+    void gen1() {
+        System.out.println("SILVER");
+    }
+}
+class Father extends Grand {
+    void gen2() {
+        System.out.println("GOLD");
+    }
+}
+class Uncle extends Grand {
+    void uncleProp() {
+        System.out.println("PLATINUM");
+    }
+}
+class Son extends Father {
+    void gen3() {
+        System.out.println("DIAMOND");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("---Hybrid inheritance----");
+        System.out.println("Son Properties:");
+        Son s = new Son();
+        s.gen1(); // Inherited from Grand
+        s.gen2(); // Inherited from Father
+        s.gen3(); // Own method of Son
+        System.out.println("\nUncle Properties:");
+        Uncle u = new Uncle();
+        u.gen1();      // Inherited from Grand
+        u.uncleProp(); // Own method of Uncle
+    }
+}
+5.
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
