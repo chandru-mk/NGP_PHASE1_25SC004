@@ -206,7 +206,6 @@ class Circle extends Shape {
     Circle(double radius) {
         this.radius = radius;
     }
-    @Override
     void calculateArea() {
         double area = 3.14 * radius * radius;
         System.out.println("Area of Circle: " + area);
@@ -218,7 +217,6 @@ class Rectangle extends Shape {
         this.length = length;
         this.breadth = breadth;
     }
-    @Override
     void calculateArea() {
         double area = length * breadth;
         System.out.println("Area of Rectangle: " + area);
@@ -230,7 +228,6 @@ class Triangle extends Shape {
         this.base = base;
         this.height = height;
     }
-    @Override
     void calculateArea() {
         double area = 0.5 * base * height;
         System.out.println("Area of Triangle: " + area);
