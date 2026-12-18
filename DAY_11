@@ -19,4 +19,258 @@ class Main
         m.add(a,b,c);
 	}
 }
+2.Different types of parameters :
 
+import java.util.*;
+class Main
+{
+    void add(int a, float b){
+        System.out.println(a+" "+b);
+        
+    }
+    void add(double c,char d){
+        System.out.print(c+" "+d);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    float b=sc.nextFloat();
+	    double c=sc.nextDouble();
+	    char d=sc.next().charAt(0);
+        Main m=new Main();
+        m.add(a,b);
+        m.add(c,d);
+	}
+}
+
+3. different order of parameters:
+import java.util.*;
+class Main
+{
+    void add(int a, char b){
+        System.out.println(a+" "+b);
+        
+    }
+    void add(char b,int a){
+        System.out.print(a+" "+b);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    
+	    char b=sc.next().charAt(0);
+        Main m=new Main();
+        m.add(a,b);
+        m.add(a,b);
+	}
+}
+
+4.QUESTION:
+You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+
+PROGRAM:
+import java.util.Scanner;
+class Student {
+    String studentName;
+    int registerNumber;
+    Student(String studentName, int registerNumber) {
+        this.studentName = studentName;
+        this.registerNumber = registerNumber;
+    }
+    int calculateTotal(int m1, int m2) {
+        return m1 + m2;
+    }
+    int calculateTotal(int m1, int m2, int m3) {
+        return m1 + m2 + m3;
+    }
+    int calculateTotal(int m1, int m2, int m3, int m4) {
+        return m1 + m2 + m3 + m4;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Student Name: ");
+        String name = sc.nextLine();
+        System.out.print("Enter Register Number: ");
+        int regNo = sc.nextInt();
+        Student s = new Student(name, regNo);
+        System.out.print("Enter Number of Subjects (2/3/4): ");
+        int n = sc.nextInt();
+        int total = 0;
+        if (n == 2) {
+            System.out.print("Enter 2 Subject Marks: ");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            total = s.calculateTotal(m1, m2);
+        }
+        else if (n == 3) {
+            System.out.print("Enter 3 Subject Marks: ");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            total = s.calculateTotal(m1, m2, m3);
+        }
+        else if (n == 4) {
+            System.out.print("Enter 4 Subject Marks: ");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            int m4 = sc.nextInt();
+            total = s.calculateTotal(m1, m2, m3, m4);
+        }
+        else {
+            System.out.println("Invalid Number of Subjects");
+            sc.close();
+            return;
+        }
+        System.out.println("\n--- Student Details ---");
+        System.out.println("Student Name: " + s.studentName);
+        System.out.println("Register Number: " + s.registerNumber);
+        System.out.println("Total Marks: " + total);
+        sc.close();
+    }
+}
+
+OUTPUT:
+
+Enter Student Name: CHANDRU  
+Enter Register Number: 004
+Enter Number of Subjects (2/3/4): 3
+Enter 3 Subject Marks: 99 99 99
+
+--- Student Details ---
+Student Name: CHANDRU 
+Register Number: 4
+Total Marks: 297
+
+5.
+class payment
+{
+    void pay()
+    {
+        System.out.print("Payment should be processed by bank");
+    }
+}
+class gpay extends payment
+{
+    void pay()
+    {
+        System.out.print("pin is required ");
+    }
+}
+class Creditcard extends payment{
+    void pay(){
+        System.out.println("Number & expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        payment g=new Gpay
+    }
+}
+
+
+6. QUESTION 2:
+
+import java.util.Scanner;
+class Shape {
+    Shape() {
+        System.out.println("Shape Area Calculation System");
+    }
+    void calculateArea() {
+        System.out.println("Calculating Area");
+    }
+}
+class Circle extends Shape {
+    double radius;
+    Circle(double radius) {
+        this.radius = radius;
+    }
+    @Override
+    void calculateArea() {
+        double area = 3.14 * radius * radius;
+        System.out.println("Area of Circle: " + area);
+    }
+}
+class Rectangle extends Shape {
+    double length, breadth;
+    Rectangle(double length, double breadth) {
+        this.length = length;
+        this.breadth = breadth;
+    }
+    @Override
+    void calculateArea() {
+        double area = length * breadth;
+        System.out.println("Area of Rectangle: " + area);
+    }
+}
+class Triangle extends Shape {
+    double base, height;
+    Triangle(double base, double height) {
+        this.base = base;
+        this.height = height;
+    }
+    @Override
+    void calculateArea() {
+        double area = 0.5 * base * height;
+        System.out.println("Area of Triangle: " + area);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Circle Radius: ");
+        double radius = sc.nextDouble();
+        System.out.print("Enter Rectangle Length: ");
+        double length = sc.nextDouble();
+        System.out.print("Enter Rectangle Breadth: ");
+        double breadth = sc.nextDouble();
+        System.out.print("Enter Triangle Base: ");
+        double base = sc.nextDouble();
+        System.out.print("Enter Triangle Height: ");
+        double height = sc.nextDouble();
+        Circle c = new Circle(radius);
+        Rectangle r = new Rectangle(length, breadth);
+        Triangle t = new Triangle(base, height);
+        System.out.println("\n--- Shape Areas ---");
+        c.calculateArea();
+        r.calculateArea();
+        t.calculateArea();
+        sc.close();
+    }
+}
+
+OUTPUT:
+Enter Circle Radius: 6.88
+Enter Rectangle Length: 7.90
+Enter Rectangle Breadth: 4.00
+Enter Triangle Base: 4.33
+Enter Triangle Height: 2.00
+Shape Area Calculation System
+Shape Area Calculation System
+Shape Area Calculation System
+
+--- Shape Areas ---
+Area of Circle: 148.630016
+Area of Rectangle: 31.6
+Area of Triangle: 4.33
