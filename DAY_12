@@ -304,3 +304,127 @@ Removes all elements from the LinkedList:
 []
 Checks whether list is empty:
 true
+
+9) QUESTION:
+A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+
+
+
+PROGRAM :
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj = new ArrayList<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 0; i < n; i++) {
+            obj.add(sc.nextInt());
+        }
+        int sum = 0;
+        for (int marks : obj) {
+            System.out.print(marks + " ");
+            sum += marks;
+        }
+        System.out.println();
+        double average = (double) sum / obj.size();
+        System.out.println(average);
+    }
+}
+
+10)import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj = new ArrayList<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 0; i < n; i++) {
+            obj.add(sc.nextInt());
+        }
+        int  sum = 0;
+        System.out.println("Product Prices:");
+        for (int marks : obj) {
+            System.out.println(marks + " ");
+            sum += marks;
+        }
+        double Discount=0;
+        System.out.println("Total Amount:"+sum);
+        System.out.println();
+        if (sum<1000){
+            System.out.println("No Discount");
+        }
+        else if(sum<=1000&&sum>3000){
+            Discount =sum*0.10;
+        }
+        else if(sum<=3000&&sum>5000){
+            Discount =sum*0.15;
+        }
+        else{
+            Discount=sum*0.20;
+        }
+        double finalAmount = sum - Discount;
+        System.out.println("Discount: " + Discount);
+        System.out.println("Final Amount: " + finalAmount);
+    }
+}
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj = new ArrayList<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 0; i < n; i++) {
+            obj.add(sc.nextInt());
+        }
+        int  sum = 0;
+        System.out.println("Product Prices:");
+        for (int marks : obj) {
+            System.out.println(marks + " ");
+            sum += marks;
+        }
+        double Discount=0;
+        System.out.println("Total Amount:"+sum);
+        System.out.println();
+        if (sum<1000){
+            System.out.println("No Discount");
+        }
+        else if(sum<=1000&&sum>3000){
+            Discount =sum*0.10;
+        }
+        else if(sum<=3000&&sum>5000){
+            Discount =sum*0.15;
+        }
+        else{
+            Discount=sum*0.20;
+        }
+        double finalAmount = sum - Discount;
+        System.out.println("Discount: " + Discount);
+        System.out.println("Final Amount: " + finalAmount);
+    }
+}
