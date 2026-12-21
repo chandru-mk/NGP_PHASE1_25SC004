@@ -1,0 +1,14 @@
+1.COLLECTION :
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        obj.add(1);
+        obj.add(10);
+        obj.add(11);
+        obj.add(10.5);
+        obj.add("HELLO");
+        System.out.println(obj);
+    }
+}
