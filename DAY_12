@@ -1,4 +1,4 @@
-1.COLLECTION :
+1.ARRAY LIST  :
 
 import java.util.*;
 class Main{
@@ -12,3 +12,295 @@ class Main{
         System.out.println(obj);
     }
 }
+
+2. ARRAY LIST USING ONLY INTEGER FROM GETTING INPUT FROM USER:
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc =new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for( i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+       
+        System.out.println(obj);
+    }
+}
+3.ARRAY LIST USING ONLY INTEGER :
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList<Integer>();
+        Scanner sc =new Scanner(System.in);
+        obj.add(12);
+        obj.add(32);
+        System.out.println(obj);
+    }
+}
+4. ACCESING , REPLACING,CHANGING AND REMOVING THE VALUE IN ARRAY LIST :
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc =new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for( i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+    }
+}
+
+OUTPUT:
+5 
+10 20 30 40 50 
+[10, 20, 30, 40, 50]
+[10, 50, 20, 30, 40, 50]
+30
+[10, 100, 20, 30, 40, 50]
+[10, 100, 20, 30, 40]
+
+5.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc =new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for( i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        obj.remove(Integer.valueOf(100));
+        System.out.println(obj);
+        System.out.println(obj.size());
+        
+    }
+}
+OUTPUT:
+
+5
+100 10 20 200 21
+[10, 20, 200, 21]
+4
+
+6.CLEAR AND CHECKING THE LIST IS EMPTY :
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc =new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for( i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+      
+        obj.remove(Integer.valueOf(100));
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.contains(10));
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+        
+    }
+}
+
+OUTPUT:
+5
+100 20 30 10 30
+[20, 30, 10, 30]
+4
+true
+[]
+true
+
+7. DISPLAYING THE INDEX VALUE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc =new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for( i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        
+        System.out.println(obj.indexOf(10));
+        System.out.println(obj.lastIndexOf(10));
+    }
+}
+OUTPUT:
+5
+10 10 20 30 40
+0
+1
+
+
+8. LINKED LIST :
+
+QUESTION:
+1. add()
+Used to add elements to the LinkedList.
+obj.add(10);
+obj.add(20);
+Output
+ 
+[10, 20]
+2. addFirst()
+Adds element at the beginning.
+obj.addFirst(5);
+Output
+[5, 10, 20]
+3. addLast()
+Adds element at the end.
+obj.addLast(30);
+Output
+[5, 10, 20, 30]
+4. get()
+Access a specific index element.
+obj.get(1);
+Output
+10
+5. getFirst()
+Returns the first element.
+obj.getFirst();
+Output
+5
+6. getLast()
+Returns the last element.
+obj.getLast();
+Output
+30
+7. set()
+Used to update/replace an element.
+obj.set(1, 100);
+Output
+[5, 100, 20, 30]
+8. remove()
+Removes element using index.
+obj.remove(2);
+Output
+[5, 100, 30]
+9. removeFirst()
+Removes the first element.
+obj.removeFirst();
+Output
+[100, 30]
+10. removeLast()
+Removes the last element.
+obj.removeLast();
+Output
+[100]
+11. contains()
+Checks whether element exists or not.
+obj.contains(100);
+Output
+true
+12. size()
+Returns total number of elements.
+obj.size();
+Output
+1
+13. clear()
+Removes all elements from the LinkedList.
+obj.clear();
+14. isEmpty()
+Checks whether list is empty.
+obj.isEmpty();
+
+PROGRAM :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        System.out.println("Used to add elements to the LinkedList:");
+        obj.add(10);
+        obj.add(20);
+        System.out.println(obj);
+        System.out.println("Adds element at the beginning:");
+        obj.addFirst(5);
+        System.out.println(obj);
+        System.out.println("Adds element at the end:");
+        obj.addLast(30);
+        System.out.println(obj);
+        System.out.println("Access a specific index element:");
+        obj.get(1);
+        System.out.println(obj);
+        System.out.println("Returns the first element:");
+        obj.getFirst();
+        System.out.println(obj);
+        System.out.println("Returns the last element:");
+        obj.getLast();
+        System.out.println(obj);
+        System.out.println("Used to update/replace an element:");
+        obj.set(1, 100);
+        System.out.println(obj);
+        System.out.println("Removes element using index:");
+        obj.remove(2);
+        System.out.println(obj);
+        System.out.println("Removes the first element:");
+        obj.removeFirst();
+        System.out.println(obj);
+        System.out.println("Removes the last element:");
+        obj.removeLast();
+        System.out.println(obj);
+        System.out.println("Checks whether element exists or not:");
+        obj.contains(100);
+        System.out.println(obj);
+        System.out.println("Returns total number of elements:");
+        obj.size();
+        System.out.println(obj);
+        System.out.println("Removes all elements from the LinkedList:");
+        obj.clear();
+        System.out.println(obj);
+        System.out.println("Checks whether list is empty:");
+        System.out.println(obj.isEmpty());
+    }
+}
+
+OUTPUT:
+Used to add elements to the LinkedList:
+[10, 20]
+Adds element at the beginning:
+[5, 10, 20]
+Adds element at the end:
+[5, 10, 20, 30]
+Access a specific index element:
+[5, 10, 20, 30]
+Returns the first element:
+[5, 10, 20, 30]
+Returns the last element:
+[5, 10, 20, 30]
+Used to update/replace an element:
+[5, 100, 20, 30]
+Removes element using index:
+[5, 100, 30]
+Removes the first element:
+[100, 30]
+Removes the last element:
+[100]
+Checks whether element exists or not:
+[100]
+Returns total number of elements:
+[100]
+Removes all elements from the LinkedList:
+[]
+Checks whether list is empty:
+true
