@@ -1,0 +1,161 @@
+1. Adds an element to the HashSet. Duplicate elements are not allowed:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.print(hs);
+    }
+}
+
+2. Removes the specified element from the HashSet:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(10);
+        System.out.print(hs);
+    }
+}
+
+3. Checks whether the specified element is present in the HashSet. Returns true or false:
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        boolean d=hs.contains(20);
+        System.out.print(d);
+    }
+}
+
+4.Returns the total number of elements present in the HashSet.
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        int d=hs.size();
+        System.out.print(d);
+    }
+}
+5.Checks whether the HashSet is empty. Returns true if empty, otherwise false:
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        boolean d=hs.isEmpty();
+        System.out.print(d);
+    }
+}
+
+6.Removes all elements from the HashSet:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.clear();
+        System.out.print(hs);
+    }
+}
+7.Adds all elements from another collection into the HashSet. Duplicate elements are ignored:
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        
+        HashSet<Integer> hs2 = new HashSet<>();
+        hs2.add(20);
+        hs2.add(30);
+        
+        hs.addAll(hs2);
+        System.out.println(hs);
+    }
+}
+
+8.Removes all elements that are common between two collections from the HashSet.
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+            HashSet<Integer> hs = new HashSet<>();
+            hs.add(10);
+            hs.add(20);
+            hs.add(30);
+            
+            HashSet<Integer> hs2 = new HashSet<>();
+            hs2.add(20);
+            hs2.add(30);
+            
+            hs.removeAll(hs2);     
+            System.out.println(hs);
+    }
+}
+
+9.Keeps only the common elements between two collections and removes the remaining elements:
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+           HashSet<Integer> hs = new HashSet<>();
+            hs.add(10);
+            hs.add(20);
+            hs.add(30);
+            
+            HashSet<Integer> hs2 = new HashSet<>();
+            hs2.add(20);
+            hs2.add(30);
+            
+            hs.retainAll(hs2);     
+            System.out.println(hs);
+    }
+}
+
+10.Returns an iterator to traverse the elements present in the HashSet:
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+          HashSet<Integer> hs = new HashSet<>();
+            hs.add(10);
+            hs.add(20);
+            hs.add(30);
+            
+            Iterator<Integer> it = hs.iterator();  
+            System.out.println(hs);
+    }
+}
+
+
+
+
+
