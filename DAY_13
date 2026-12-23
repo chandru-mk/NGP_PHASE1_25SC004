@@ -10,7 +10,6 @@ public class Main {
         System.out.print(hs);
     }
 }
-
 2. Removes the specified element from the HashSet:
 import java.util.*;
 public class Main {
