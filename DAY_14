@@ -1,0 +1,115 @@
+ QUESTION 1- RECURSION (TAIL)
+ import java.util.*;
+public class Main
+{   static void display(int n){
+    if(n>0){
+    System.out.println(n+" ");
+    display(n-1);}
+}
+	public static void main(String[] args) {
+	    int n=3;
+	    display(n);
+		
+	}
+}
+
+ QUESTION 2- RECURSION (HEAD)
+ import java.util.*;
+public class Main
+{   static void display(int n){
+    if(n>0){
+    display(n-1);
+         System.out.println(n+" ");
+    }
+}
+	public static void main(String[] args) {
+	    int n=3;
+	    display(n);
+		
+	}
+}
+
+QUESTION 3-SUM OF N DIGITS BY RECURSION 
+
+import java.util.*;
+class Main {
+    static int display(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        return n + display(n - 1);
+    }
+    public static void main(String[] args) {
+        int n = 5;
+        System.out.println(display(n)); 
+    }
+}
+
+QUESTION 4-FACTORIAL BY RECURSION
+
+import java.util.*;
+class Main {
+    static int display(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        return n * display(n - 1);
+    }
+    public static void main(String[] args) {
+        int n = 5;
+        System.out.println(display(n)); 
+    }
+}
+
+QUESTION 5-FIBONACCI SERIES IN THE SPECIFIC PLACE
+import java.util.*;
+class Main {
+    static int display(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        return display(n-1) + display(n - 2);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println(display(n)); 
+    }
+}
+
+ QUESTION 6- FIBONACCI SERIES 
+ import java.util.*;
+
+class Main {
+    static int display(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        return display(n-1) + display(n - 2);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        System.out.print(display(i)+" "); 
+    }
+}
+
+ QUESTION 7-PRODUCT OF N DIGITS
+ import java.util.*;
+
+class Main {
+    static int display(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        return n* display(n - 1);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.print(display(n)+" "); 
+    }
+}
