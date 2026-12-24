@@ -1,24 +1,43 @@
 1. SUM OF ARRAY USING RECURSION 
 import java.util.*;
-
-class Main {
-    static int sum(int[] arr, int index) {
-        if (index == arr.length) {
+class Main{
+    static int sum(int arr[],int n){
+        if(n==0){
             return 0;
+    
         }
-        return arr[index] + sum(arr, index + 1);
+        return arr[n-1]+sum(arr,n-1);
+        
     }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+            System.out.print(sum(arr,n));
+    }
+}
 
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
-        int[] arr = new int[n];
+2. LARGEST ELEMENT IN ARRAY USING RECURSION:
 
-        for (int i = 0; i < n; i++) {
-            arr[i] = sc.nextInt();
+import java.util.*;
+class Main{
+    static int max(int arr[],int n){
+        if(n==0){
+            return arr[0];
         }
-
-        System.out.println(sum(arr, 0));
-        sc.close();
+        int res=max(arr,n-1);
+        if(arr[n-1]>res)
+        return arr[n-1];
+        return res;  
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+            System.out.print(max(arr,n));
     }
 }
