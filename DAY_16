@@ -561,3 +561,66 @@ class Main
     m.display();
 }
 }
+
+
+10. 
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next,prev;
+	Node(int d)
+	{
+		this.data=d;
+		this.next=null;
+		this.prev=null;
+	}
+}
+class Main
+{
+	Node head,tail;
+	void insert(int data) {
+		Node n = new Node(data);
+		if(head==null) {
+			head=n;
+			tail=n;
+		}
+		else
+		{
+			tail.next=n;
+			n.prev=tail;
+			tail=n;
+		}
+
+	}
+	void ose(int s) {
+	    int c=0;
+		if(head==null) {
+			System.out.print("Linked list is empty");
+			return;
+		}
+		else {
+			tail=head;
+			while(tail!=null)
+			{
+			   if(tail.data==s)
+			   c++;
+			   tail=tail.next;
+			}
+		
+		}
+		System.out.print("Specific Element Occuranve Count "+c);
+	}
+	public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    Main m = new Main();
+    for (int i = 0; i < n; i++) {
+        int val = sc.nextInt();
+        m.insert(val);
+    }
+    int s=sc.nextInt();
+    m.ose(s);
+}
+}
